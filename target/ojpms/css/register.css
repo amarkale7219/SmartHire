@@ -1,0 +1,24 @@
+/* register.css — inherits login.css auth styles, adds select styling */
+/* All auth layout is in login.css; this adds select-specific overrides */
+.auth-input-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #DCE6F1;
+    border-radius: 7px;
+    font-size: 14px;
+    color: #1D2226;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: all 0.2s;
+    background: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23666' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 40px;
+    appearance: none;
+    cursor: pointer;
+}
+.auth-input-group select:focus {
+    border-color: #0A66C2;
+    box-shadow: 0 0 0 3px rgba(10,102,194,0.12);
+}

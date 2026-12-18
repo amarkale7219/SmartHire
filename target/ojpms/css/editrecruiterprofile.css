@@ -1,0 +1,50 @@
+/* editrecruiterprofile.css */
+.erp-header-card{
+  margin:24px 28px 20px;padding:20px 24px;
+  background:#fff;border:1px solid #DCE6F1;border-radius:10px;
+  box-shadow:0 1px 4px rgba(0,0,0,.05);
+}
+.erp-title{font-family:'Poppins',sans-serif;font-size:18px;font-weight:700;color:#1D2226;display:flex;align-items:center;gap:9px;margin-bottom:4px;}
+.erp-title i{color:#0A66C2;}
+.erp-subtitle{font-size:13.5px;color:#666;}
+
+.erp-content{
+  display:grid;grid-template-columns:260px 1fr;gap:20px;padding:0 28px 28px;
+}
+.erp-profile-card{
+  background:#fff;border:1px solid #DCE6F1;border-radius:10px;
+  padding:28px 20px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.05);align-self:start;
+}
+.erp-avatar{
+  width:72px;height:72px;background:linear-gradient(135deg,#0A66C2,#004182);
+  color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:'Poppins',sans-serif;font-size:28px;font-weight:700;
+  margin:0 auto 14px;text-transform:uppercase;
+}
+.erp-profile-card h2{font-size:16px;font-weight:700;color:#1D2226;margin-bottom:6px;}
+.erp-role{
+  display:inline-block;padding:4px 14px;background:#EAF4FF;color:#0A66C2;
+  border-radius:20px;font-size:12px;font-weight:600;margin-bottom:14px;
+}
+.erp-tip{font-size:12.5px;color:#888;line-height:1.6;}
+
+.erp-form-card{
+  background:#fff;border:1px solid #DCE6F1;border-radius:10px;
+  padding:28px;box-shadow:0 1px 4px rgba(0,0,0,.05);
+}
+.erp-form-title{
+  font-family:'Poppins',sans-serif;font-size:16px;font-weight:600;
+  color:#1D2226;margin-bottom:20px;padding-bottom:12px;
+  border-bottom:1px solid #DCE6F1;display:flex;align-items:center;gap:8px;
+}
+.erp-form-title i{color:#0A66C2;}
+.erp-update-btn{
+  width:100%;padding:12px;background:#0A66C2;color:#fff;
+  border:none;border-radius:8px;font-size:14.5px;font-weight:600;
+  cursor:pointer;font-family:'Inter',sans-serif;transition:all .2s;
+  display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px;
+}
+.erp-update-btn:hover{background:#004182;transform:translateY(-1px);box-shadow:0 4px 14px rgba(10,102,194,.25);}
+
+@media(max-width:900px){.erp-content{grid-template-columns:1fr;}}
+@media(max-width:768px){.erp-header-card{margin:16px;}.erp-content{padding:0 16px 16px;}}

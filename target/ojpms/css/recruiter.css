@@ -1,0 +1,54 @@
+/* recruiter.css */
+.rd-search {
+    padding: 8px 14px; border: 1.5px solid #DCE6F1; border-radius: 7px;
+    font-size: 13.5px; font-family: 'Inter', sans-serif; color: #1D2226;
+    outline: none; width: 220px; transition: all 0.2s;
+}
+.rd-search:focus { border-color: #0A66C2; box-shadow: 0 0 0 3px rgba(10,102,194,0.10); }
+
+.btn-welcome-rd {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 20px; background: rgba(255,255,255,0.20); color: #fff;
+    border: 1.5px solid rgba(255,255,255,0.40); border-radius: 6px;
+    font-size: 13.5px; font-weight: 600; transition: all 0.2s; margin-right: 8px;
+    text-decoration: none;
+}
+.btn-welcome-rd:hover { background: rgba(255,255,255,0.30); }
+.btn-welcome-rd-outline {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 20px; background: transparent; color: rgba(255,255,255,0.85);
+    border: 1.5px solid rgba(255,255,255,0.30); border-radius: 6px;
+    font-size: 13.5px; font-weight: 500; transition: all 0.2s; text-decoration: none;
+}
+.btn-welcome-rd-outline:hover { background: rgba(255,255,255,0.10); color: #fff; }
+
+.rd-grid {
+    display: grid; grid-template-columns: 1fr 320px; gap: 20px;
+    padding: 0 28px 28px;
+}
+.rd-card-title {
+    font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 600;
+    color: #1D2226; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
+}
+.rd-card-title i { color: #0A66C2; }
+.rd-quick-actions { padding: 20px; }
+.rd-action-item {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 10px; border-radius: 8px; transition: all 0.2s;
+    text-decoration: none; color: inherit; cursor: pointer;
+}
+.rd-action-item:hover { background: #F5F7FA; }
+.rd-action-icon {
+    width: 38px; height: 38px; background: #EAF4FF; color: #0A66C2;
+    border-radius: 9px; display: flex; align-items: center; justify-content: center;
+    font-size: 15px; flex-shrink: 0;
+}
+.rd-action-icon-red { background: #FEE2E2; color: #CC1016; }
+.rd-action-item h4 { font-size: 13.5px; font-weight: 600; color: #1D2226; margin-bottom: 2px; }
+.rd-action-item p  { font-size: 12px; color: #666; }
+
+@media (max-width: 900px) { .rd-grid { grid-template-columns: 1fr; } }
+@media (max-width: 768px) {
+    .rd-grid { padding: 0 16px 16px; }
+    .topbar-right .rd-search { display: none; }
+}

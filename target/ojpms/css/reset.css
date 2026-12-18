@@ -1,0 +1,25 @@
+/* reset.css — Additional styles for reset password page */
+.reset-lock-icon {
+    width: 64px; height: 64px; background: rgba(255,255,255,0.15);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 28px; color: #fff; margin-bottom: 20px;
+}
+.reset-btn {
+    width: 100%; padding: 12px; background: #B45309; color: #fff;
+    border: none; border-radius: 7px; font-size: 14.5px; font-weight: 600;
+    cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.2s;
+    letter-spacing: 0.3px; margin-top: 4px;
+}
+.reset-btn:hover { background: #92400e; transform: translateY(-1px); box-shadow: 0 4px 14px rgba(180,83,9,0.25); }
+
+.back-login {
+    display: inline-flex; align-items: center; gap: 7px;
+    margin-top: 16px; font-size: 13.5px; color: #0A66C2; font-weight: 500;
+    transition: color 0.2s;
+}
+.back-login:hover { color: #004182; text-decoration: underline; }
+
+.message {
+    margin-top: 12px; font-size: 13.5px; font-weight: 500;
+    color: #057642; min-height: 20px;
+}

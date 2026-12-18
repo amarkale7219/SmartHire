@@ -1,0 +1,19 @@
+/* my-applications.css */
+.ma-back-btn {
+    width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;
+    background: #F5F7FA; border: 1px solid #DCE6F1; border-radius: 7px;
+    color: #666; font-size: 14px; text-decoration: none; transition: all 0.2s;
+}
+.ma-back-btn:hover { background: #EAF4FF; color: #0A66C2; }
+
+.stats-grid { grid-template-columns: repeat(2, 200px); }
+
+.ma-desc {
+    max-width: 280px; font-size: 12.5px; color: #666;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+    .stats-grid { grid-template-columns: 1fr 1fr; padding: 16px; }
+    .data-table { font-size: 12px; }
+}

@@ -1,0 +1,37 @@
+/* rejected-candidates.css */
+.rj-count-icon{
+  width:46px;height:46px;background:#FEE2E2;color:#CC1016;
+  border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:20px;
+}
+.rj-content{padding:0 28px 28px;}
+.candidate-container{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;
+}
+.candidate-card{
+  background:#fff;border:1px solid #DCE6F1;border-radius:10px;
+  overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);transition:all .2s;
+}
+.candidate-card:hover{box-shadow:0 6px 20px rgba(0,0,0,.10);transform:translateY(-2px);}
+.card-header{
+  padding:16px 18px;border-bottom:1px solid #F0F4F8;
+  display:flex;align-items:center;gap:12px;background:#FFF8F8;
+}
+.avatar{
+  width:46px;height:46px;background:#FEE2E2;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:#CC1016;font-size:19px;flex-shrink:0;
+}
+.card-header h2{font-size:15px;font-weight:600;color:#1D2226;margin-bottom:5px;}
+.rejected-status{
+  display:inline-block;padding:3px 10px;background:#FEE2E2;color:#CC1016;
+  border:1px solid #fca5a5;border-radius:20px;font-size:11.5px;font-weight:700;
+}
+.card-body{padding:14px 18px;display:flex;flex-direction:column;gap:8px;}
+.card-body p{display:flex;align-items:center;gap:8px;font-size:13px;color:#555;}
+.card-body p i{color:#CC1016;width:14px;text-align:center;flex-shrink:0;}
+.card-actions{
+  padding:12px 18px;border-top:1px solid #F0F4F8;
+  display:flex;gap:8px;flex-wrap:wrap;background:#FAFBFC;
+}
+.btn-success{background:#057642;color:#fff;border:none;}
+.btn-success:hover{background:#045a34;transform:translateY(-1px);}
+@media(max-width:768px){.candidate-container{grid-template-columns:1fr;}.rj-content{padding:0 16px 16px;}}
